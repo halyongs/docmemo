@@ -8,6 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light only">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
@@ -21,9 +22,7 @@
    PICTURE: 열린 문서 자체(페이지 + 필기 + 메모 핀), 빈 화면에는 교정지 한 장
    COLOUR and TYPE: 책상 회색, 잉크 #16191d, 교정 빨강 #d7261e, 보조 파랑 / IBM Plex Sans KR, 문서 본문 Noto Serif KR
    LAYOUT: 위 도구막대, 왼쪽 사이드바(문서함·색인·검색), 가운데 쪽 스크롤 */
-:root{color-scheme:light dark;--bg:#e6e8eb;--bar:#fff;--side:#f6f7f8;--ink:#16191d;--mute:#5d6670;--line:#d5d9de;--red:#d7261e;--blue:#1f5fbf;--sel:#fde8e7;--chip:#eef0f2;--memo:#fffdf3}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15181c;--bar:#1e2227;--side:#1a1d22;--ink:#e8eaed;--mute:#9aa3ad;--line:#2e343b;--blue:#6ea0ff;--sel:#3a1d1c;--chip:#262b31;--memo:#22262b}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#15181c;--bar:#1e2227;--side:#1a1d22;--ink:#e8eaed;--mute:#9aa3ad;--line:#2e343b;--blue:#6ea0ff;--sel:#3a1d1c;--chip:#262b31;--memo:#22262b}
+:root{color-scheme:light;--bg:#e6e8eb;--bar:#fff;--side:#f6f7f8;--ink:#16191d;--mute:#5d6670;--line:#d5d9de;--red:#d7261e;--blue:#1f5fbf;--sel:#fde8e7;--chip:#eef0f2;--memo:#fffdf3}
 :root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
